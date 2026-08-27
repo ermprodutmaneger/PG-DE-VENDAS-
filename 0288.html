@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZeikNem ⚡ Aprovação no ENEM com 10 minutos por dia — R$14,99 uma vez</title>
+<meta name="description" content="Redação corrigida por FOTO no padrão ENEM, 109 questões comentadas, simulado cronometrado e matemática do zero. No seu celular, 10 min por dia. R$14,99 uma vez só.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%238b5cf6'/%3E%3Cstop offset='1' stop-color='%2322d3ee'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect x='2' y='2' width='44' height='44' rx='12' fill='url(%23g)'/%3E%3Cpath d='M14 15 H34 L20 33 H34' stroke='%230a0e1c' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--p:#7c3aed;--p2:#8b5cf6;--c:#22d3ee;--y:#fbbf24;--g:#22c55e;--bg:#050507;--card:rgba(255,255,255,.045);--line:rgba(255,255,255,.09);--tx:#eef1ff;--mut:#9aa3c7}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--tx);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+/* orbes flutuantes */
+.orb{position:fixed;border-radius:50%;filter:blur(90px);opacity:.16;pointer-events:none;z-index:0;animation:blob 18s ease-in-out infinite}
+@keyframes blob{0%,100%{transform:translate(0,0) scale(1)}33%{transform:translate(60px,-50px) scale(1.2)}66%{transform:translate(-50px,40px) scale(.9)}}
+.wrap{position:relative;z-index:1;max-width:1060px;margin:0 auto;padding:0 20px}
+/* header */
+header{position:sticky;top:0;z-index:60;background:rgba(5,5,7,.72);backdrop-filter:blur(22px);border-bottom:1px solid var(--line)}
+.hrow{display:flex;align-items:center;gap:10px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.15rem}
+.logo .i{width:36px;height:36px;border-radius:11px;background:linear-gradient(135deg,var(--p2),var(--c));display:flex;align-items:center;justify-content:center;box-shadow:0 0 18px rgba(124,58,237,.55);font-size:1.1rem}
+.logo span i{font-style:normal;background:linear-gradient(135deg,var(--p2),var(--c));-webkit-background-clip:text;background-clip:text;color:transparent}
+/* CTA */
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:linear-gradient(135deg,var(--p2),var(--c));color:#fff;text-decoration:none;font-weight:800;border-radius:16px;padding:18px 32px;font-size:1.06rem;box-shadow:0 6px 0 rgba(0,0,0,.35),0 16px 40px rgba(124,58,237,.5);transition:transform .1s,filter .2s;position:relative;overflow:hidden;letter-spacing:.3px}
+.cta:hover{filter:brightness(1.1)}
+.cta:active{transform:translateY(4px);box-shadow:0 2px 0 rgba(0,0,0,.35)}
+.cta::after{content:"";position:absolute;top:0;left:0;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:translateX(-170%) skewX(-18deg);animation:shine 3s infinite}
+@keyframes shine{0%{transform:translateX(-170%) skewX(-18deg)}55%,100%{transform:translateX(320%) skewX(-18deg)}}
+.cta.small{padding:11px 18px;font-size:.88rem;border-radius:12px}
+/* countdown ENEM */
+.enembar{background:linear-gradient(90deg,rgba(124,58,237,.2),rgba(34,211,238,.14));border-bottom:1px solid var(--line);text-align:center;padding:11px 14px;font-size:.88rem;font-weight:700;color:#ddd8fd}
+.enembar b{color:var(--y);font-size:1.05rem}
+/* hero */
+.hero{padding:74px 0 46px;text-align:center}
+.badge{display:inline-flex;align-items:center;gap:8px;background:rgba(34,211,238,.1);border:1px solid rgba(34,211,238,.35);color:#7dd3fc;font-size:.76rem;font-weight:800;letter-spacing:1.8px;padding:8px 16px;border-radius:999px;margin-bottom:24px}
+h1{font-size:clamp(2rem,5.6vw,3.6rem);font-weight:800;letter-spacing:-.035em;line-height:1.1}
+h1 em{font-style:normal;background:linear-gradient(135deg,var(--p2),var(--c));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--mut);font-size:clamp(1rem,2.4vw,1.18rem);line-height:1.65;max-width:730px;margin:20px auto 0}
+.sub b{color:var(--tx)}
+.price-line{margin:28px 0 6px;font-size:1.15rem}
+.price-line s{color:var(--mut);margin-right:10px}
+.price-line b{font-size:2.2rem;color:var(--y);text-shadow:0 0 26px rgba(251,191,36,.45)}
+.once{color:var(--mut);font-size:.9rem;margin-bottom:28px}
+.trust{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+.tbadge{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:.8rem;font-weight:700;color:#cdd5f5}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:44px 0 0}
+@media(max-width:700px){.stats{grid-template-columns:repeat(2,1fr)}}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 10px;text-align:center;backdrop-filter:blur(12px)}
+.stat b{display:block;font-size:1.75rem;font-weight:800;background:linear-gradient(135deg,#c4b5fd,#7dd3fc);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{font-size:.72rem;color:var(--mut);text-transform:uppercase;letter-spacing:1.5px;font-weight:700}
+/* seções */
+section{padding:60px 0}
+.kicker{text-align:center;color:var(--c);font-size:.78rem;font-weight:800;letter-spacing:2.8px;text-transform:uppercase;margin-bottom:14px}
+h2{font-size:clamp(1.55rem,4.2vw,2.35rem);font-weight:800;letter-spacing:-.025em;text-align:center;line-height:1.18}
+h2 em{font-style:normal;color:var(--y)}
+.lead{text-align:center;color:var(--mut);max-width:660px;margin:14px auto 36px;line-height:1.65}
+/* cards */
+.grid{display:grid;gap:14px}
+.g3{grid-template-columns:repeat(3,1fr)}
+@media(max-width:780px){.g3{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px;backdrop-filter:blur(14px);transition:transform .25s,border-color .25s,box-shadow .25s}
+.card:hover{transform:translateY(-5px);border-color:rgba(139,92,246,.55);box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.card .em{font-size:2rem;display:block;margin-bottom:12px}
+.card h3{font-size:1.06rem;margin-bottom:8px}
+.card p{color:var(--mut);font-size:.92rem;line-height:1.62}
+.card p b{color:var(--tx)}
+/* dor */
+.pain{border-left:4px solid #ef4444}
+.pain h3{color:#fecaca}
+/* ===== phone com slideshow ===== */
+.phonebox{display:flex;gap:30px;align-items:center;flex-wrap:wrap;justify-content:center}
+.phone{width:300px;flex:none;border-radius:46px;background:#10121f;border:10px solid #23263d;box-shadow:0 34px 90px rgba(0,0,0,.65),0 0 70px rgba(124,58,237,.28);overflow:hidden;position:relative}
+.phone .notch{height:26px;background:#10121f;display:flex;align-items:center;justify-content:center}
+.phone .notch i{width:82px;height:6px;border-radius:99px;background:#2c3050}
+.scr{height:430px;position:relative;overflow:hidden}
+.slide{position:absolute;inset:0;padding:14px;opacity:0;transform:translateX(28px);transition:opacity .6s,transform .6s}
+.slide.on{opacity:1;transform:none}
+.shead{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.shead b{font-size:.78rem}
+.shead span{font-size:.66rem;color:var(--mut)}
+.prog{height:12px;background:rgba(255,255,255,.07);border-radius:99px;overflow:hidden;margin:6px 0 12px}
+.prog i{display:block;height:100%;background:linear-gradient(90deg,#16a34a,#4ade80);border-radius:99px;transition:width 1s}
+.qz{background:rgba(255,255,255,.05);border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;font-size:.72rem;margin-bottom:7px;display:flex;gap:8px;align-items:center;color:var(--mut)}
+.qz .l{width:22px;height:22px;flex:none;border-radius:7px;background:rgba(255,255,255,.09);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.6rem;color:var(--tx)}
+.qz.ok{border-color:#22c55e;background:rgba(34,197,94,.12)}
+.qz.ok .l{background:#22c55e;color:#fff}
+.bignum{font-size:3rem;font-weight:800;text-align:center;background:linear-gradient(135deg,#fbbf24,#f97316);-webkit-background-clip:text;background-clip:text;color:transparent;margin:10px 0 2px}
+.cbars{margin-top:10px}
+.cbar{margin-bottom:9px}
+.cbar span{display:flex;justify-content:space-between;font-size:.66rem;color:var(--mut);margin-bottom:3px}
+.cbar span b{color:var(--tx)}
+.cbar .prog{margin:0}
+.cbar .prog i{background:linear-gradient(90deg,var(--p2),var(--c))}
+.tnode{width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.85rem;color:#fff;margin:0 auto 6px}
+.pdots{display:flex;gap:6px;justify-content:center;padding:10px 0 14px}
+.pdots i{width:7px;height:7px;border-radius:99px;background:#39406b;transition:.3s}
+.pdots i.on{background:linear-gradient(135deg,var(--p2),var(--c));width:20px}
+/* timeline primeira semana */
+.week{max-width:640px;margin:0 auto}
+.day{display:flex;gap:16px;position:relative;padding-bottom:26px}
+.day:last-child{padding-bottom:0}
+.day::before{content:"";position:absolute;left:21px;top:46px;bottom:0;width:2px;background:linear-gradient(180deg,var(--p2),rgba(139,92,246,.15))}
+.day:last-child::before{display:none}
+.day .n{flex:none;width:44px;height:44px;border-radius:50%;background:var(--card);border:2px solid var(--p2);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.8rem;color:#c4b5fd}
+.day h3{font-size:1rem;margin-bottom:4px;margin-top:6px}
+.day p{color:var(--mut);font-size:.9rem;line-height:1.55}
+.day p b{color:var(--tx)}
+/* comparativo */
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:720px){.cmp{grid-template-columns:1fr}}
+.cmp .col{border-radius:26px;padding:28px;border:1px solid var(--line)}
+.cmp .old{background:rgba(239,68,68,.04)}
+.cmp .new{background:linear-gradient(160deg,rgba(124,58,237,.16),rgba(34,211,238,.08));border-color:rgba(139,92,246,.55);box-shadow:0 0 60px rgba(124,58,237,.16);position:relative}
+.cmp .tag{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,var(--p2),var(--c));border-radius:999px;padding:5px 18px;font-size:.68rem;font-weight:800;letter-spacing:1.2px;white-space:nowrap}
+.cmp h3{font-size:1.12rem;margin-bottom:6px}
+.cmp .pr{font-size:1.75rem;font-weight:800;margin-bottom:16px}
+.cmp .old .pr{color:#f87171;text-decoration:line-through;font-size:1.25rem}
+.cmp .new .pr{color:var(--y)}
+.cmp ul{list-style:none}
+.cmp li{padding:10px 0;border-bottom:1px dashed var(--line);font-size:.92rem;color:#c7cdea}
+.cmp .old li{color:#b09595}
+.cmp li:last-child{border:none}
+.note{text-align:center;color:var(--mut);font-size:.74rem;margin-top:16px}
+/* oferta */
+.offer{background:linear-gradient(160deg,rgba(124,58,237,.18),rgba(34,211,238,.08));border:1px solid rgba(139,92,246,.4);border-radius:32px;padding:48px 30px;text-align:center;position:relative;overflow:hidden}
+.offer .rays{position:absolute;left:50%;top:-160px;width:760px;height:760px;transform:translateX(-50%);background:conic-gradient(from 0deg,transparent 0 12deg,rgba(251,191,36,.06) 12deg 20deg,transparent 20deg 36deg);border-radius:50%;animation:spin 26s linear infinite;pointer-events:none}
+@keyframes spin{to{transform:translateX(-50%) rotate(360deg)}}
+.offer .pbox{margin:24px auto;display:inline-block;background:rgba(0,0,0,.35);border:1px solid var(--line);border-radius:24px;padding:22px 48px}
+.offer .pbox s{color:var(--mut)}
+.offer .pbox b{display:block;font-size:3.6rem;letter-spacing:-.03em;color:var(--y);text-shadow:0 0 44px rgba(251,191,36,.45)}
+.offer .pbox span{color:var(--mut);font-size:.9rem}
+.incl{display:grid;gap:9px;max-width:540px;margin:24px auto;text-align:left}
+.incl div{background:rgba(0,0,0,.25);border:1px solid var(--line);border-radius:14px;padding:13px 16px;font-size:.92rem}
+.incl b{color:#a5f3fc}
+.safe{margin-top:20px;color:var(--mut);font-size:.82rem}
+/* faq */
+.faqbox{max-width:760px;margin:0 auto}
+details{background:var(--card);border:1px solid var(--line);border-radius:18px;margin-bottom:12px;overflow:hidden}
+summary{padding:18px 22px;cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.35rem;color:var(--p2);transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg)}
+details .a{padding:0 22px 20px;color:var(--mut);font-size:.93rem;line-height:1.7}
+details .a b{color:var(--tx)}
+/* footer */
+footer{border-top:1px solid var(--line);padding:36px 0 120px;text-align:center;color:var(--mut);font-size:.8rem;line-height:1.9}
+footer b{color:var(--tx)}
+/* barra CTA fixa embaixo */
+#sticky{position:fixed;left:0;right:0;bottom:0;z-index:70;background:rgba(8,8,14,.9);backdrop-filter:blur(24px);border-top:1px solid var(--line);padding:12px 16px;transform:translateY(110%);transition:transform .4s cubic-bezier(.2,.9,.3,1.2)}
+#sticky.on{transform:none}
+#sticky .in{max-width:860px;margin:0 auto;display:flex;align-items:center;gap:14px;justify-content:space-between;flex-wrap:wrap}
+#sticky .pr b{color:var(--y);font-size:1.25rem}
+#sticky .pr s{color:var(--mut);font-size:.82rem;margin-right:6px}
+#sticky .pr span{display:block;font-size:.68rem;color:var(--mut)}
+/* reveal */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .75s,transform .75s}
+.rv.on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.cta::after,.orb,.offer .rays{animation:none}}
+</style>
+</head>
+<body>
+<div class="orb" style="width:420px;height:420px;background:#7c3aed;top:-120px;right:-120px"></div>
+<div class="orb" style="width:340px;height:340px;background:#0891b2;bottom:12%;left:-140px;animation-delay:-7s"></div>
+<div class="orb" style="width:260px;height:260px;background:#db2777;top:44%;right:-100px;animation-delay:-12s"></div>
+
+<header>
+  <div class="wrap hrow">
+    <div class="logo"><div class="i">⚡</div><span>Zeik<i>Nem</i></span></div>
+    <a class="cta small" style="margin-left:auto" href="https://pay.sunize.com.br/WsUZzgBI#758533d3-0736-4317-8e46-e0ae1b77d73e" target="_blank" rel="noopener">QUERO APROVAR →</a>
+  </div>
+</header>
+
+<div class="enembar">🎯 O ENEM 2026 está chegando: faltam <b id="cd">—</b> — cada dia conta</div>
+
+<!-- HERO -->
+<div class="wrap hero">
+  <div class="badge">⚡ SEU APP DE ESTUDOS, 10 MINUTOS POR DIA</div>
+  <h1>Quem passa não tem <em>mais tempo</em>.<br>Tem <em>praticidade</em>.</h1>
+  <p class="sub">O ZeikNem corrige sua redação <b>por FOTO</b> no padrão do ENEM, treina com <b>109 questões comentadas</b>, simula a prova com cronômetro e ensina <b>matemática do zero</b> — direto no seu celular, viciante igual game.</p>
+  <p class="price-line"><s>R$ 97</s> <b>R$ 14,99</b></p>
+  <p class="once">pagamento único · acesso vitalício · sem mensalidade</p>
+  <a class="cta" href="https://pay.sunize.com.br/WsUZzgBI#758533d3-0736-4317-8e46-e0ae1b77d73e" target="_blank" rel="noopener">GARANTIR MEU ACESSO →</a>
+  <div class="trust">
+    <span class="tbadge">⚡ Acesso imediato</span>
+    <span class="tbadge">🔒 Pagamento seguro</span>
+    <span class="tbadge">📱 Android, iPhone e PC</span>
+    <span class="tbadge">📴 Funciona offline</span>
+  </div>
+  <div class="stats">
+    <div class="stat"><b>109</b><span>questões comentadas</span></div>
+    <div class="stat"><b>15</b><span>matérias do ENEM</span></div>
+    <div class="stat"><b>5</b><span>competências na redação</span></div>
+    <div class="stat"><b>10min</b><span>por dia bastam</span></div>
+  </div>
+</div>
+
+<!-- DOR -->
+<section>
+  <div class="wrap">
+    <div class="kicker rv">se isso é você, continue lendo</div>
+    <h2 class="rv">O problema nunca foi você.<br>Foi <em>faltar a ferramenta certa</em>.</h2>
+    <p class="lead rv">Material empilhando, cronograma que não fecha, redação sem correção — e a prova chegando.</p>
+    <div class="grid g3">
+      <div class="card pain rv"><span class="em">😵</span><h3>"Não sei por onde começar"</h3><p>O ZeikNem monta seu <b>plano semanal</b> e te diz exatamente o que fazer hoje — sem planejamento na mão.</p></div>
+      <div class="card pain rv"><span class="em">📝</span><h3>"Travo na redação"</h3><p>Escreva ou tire uma <b>foto</b> e receba a nota de 0 a 1000 nas <b>5 competências</b>, com o que corrigir em cada uma.</p></div>
+      <div class="card pain rv"><span class="em">➗</span><h3>"Nunca fui bom de matemática"</h3><p>A trilha começa no <b>zero absoluto</b> — e as ferramentas resolvem a conta <b>junto com você</b>, passo a passo.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- APP AO VIVO -->
+<section>
+  <div class="wrap">
+    <div class="kicker rv">olha ele funcionando</div>
+    <h2 class="rv">Estudar com method ≠ estudar <em>com prazer</em>. Aqui são os dois.</h2>
+    <p class="lead rv">O app troca de tela sozinho aí embaixo — é assim dentro do ZeikNem.</p>
+    <div class="phonebox rv">
+      <div class="phone">
+        <div class="notch"><i></i></div>
+        <div class="scr">
+          <div class="slide on" id="s1">
+            <div class="shead"><b>🏁 Simulado ENEM</b><span>⏱️ 04:12</span></div>
+            <div class="prog"><i style="width:70%"></i></div>
+            <div style="font-size:.78rem;font-weight:700;margin-bottom:9px">Questão 7 de 10</div>
+            <div class="qz ok"><span class="l">B</span> Resposta correta ✓</div>
+            <div class="qz"><span class="l">C</span> Próxima questão...</div>
+            <div class="qz"><span class="l">D</span> Faltam 3</div>
+            <div style="text-align:center;margin-top:14px;font-size:1.5rem">⭐⭐⭐</div>
+            <div style="text-align:center;color:#fbbf24;font-weight:800;font-size:.8rem">COMBO x3 🔥 +10 XP</div>
+          </div>
+          <div class="slide" id="s2">
+            <div class="shead"><b>📝 Sua redação</b><span>por foto 📸</span></div>
+            <div class="bignum">840<span style="font-size:1.2rem">/1000</span></div>
+            <div style="text-align:center;color:var(--mut);font-size:.7rem;margin-bottom:12px">estimativa nas 5 competências</div>
+            <div class="cbars">
+              <div class="cbar"><span>C1 · norma culta <b>160</b></span><div class="prog"><i style="width:80%"></i></div></div>
+              <div class="cbar"><span>C2 · tema <b>170</b></span><div class="prog"><i style="width:85%"></i></div></div>
+              <div class="cbar"><span>C3 · argumentação <b>160</b></span><div class="prog"><i style="width:80%"></i></div></div>
+              <div class="cbar"><span>C4 · coesão <b>170</b></span><div class="prog"><i style="width:85%"></i></div></div>
+              <div class="cbar"><span>C5 · proposta <b>180</b></span><div class="prog"><i style="width:90%"></i></div></div>
+            </div>
+          </div>
+          <div class="slide" id="s3">
+            <div class="shead"><b>➗ Matemática do zero</b><span>trilha</span></div>
+            <div style="text-align:center;margin-top:8px">
+              <div class="tnode" style="background:linear-gradient(135deg,#fbbf24,#f59e0b);box-shadow:0 0 24px rgba(251,191,36,.4)">✔</div>
+              <div style="font-size:.7rem;color:var(--mut)">1. Números e operações</div>
+              <div class="tnode" style="background:linear-gradient(135deg,var(--p2),var(--c));box-shadow:0 0 24px rgba(124,58,237,.5);margin-top:12px">2</div>
+              <div style="font-size:.7rem;color:var(--mut)">2. Frações — sem medo!</div>
+              <div class="tnode" style="background:rgba(255,255,255,.08);border:1.5px solid var(--line);margin-top:12px;color:var(--mut)">3</div>
+              <div style="font-size:.7rem;color:var(--mut)">3. Decimais e dinheiro</div>
+            </div>
+          </div>
+        </div>
+        <div class="pdots"><i class="on"></i><i></i><i></i></div>
+      </div>
+      <div style="max-width:430px">
+        <div class="card" style="margin-bottom:14px"><span class="em" style="font-size:1.5rem">🎉</span><h3>Acertou? O app comemora.</h3><p>Confete, som de vitória, voz de parabéns e XP subindo. Seu cérebro pede mais — é assim que hábito nasce.</p></div>
+        <div class="card" style="margin-bottom:14px"><span class="em" style="font-size:1.5rem">📸</span><h3>Redação corrigida na hora.</h3><p>Foto do papel → nota nas 5 competências + o que melhorar em cada uma. Sem esperar professor, sem pagar por correção.</p></div>
+        <div class="card"><span class="em" style="font-size:1.5rem">🔥</span><h3>Constância que se sustenta.</h3><p>Missões diárias, ofensiva de dias e níveis. Fica difícil faltar — e é exatamente esse o segredo de quem passa.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRIMEIRA SEMANA -->
+<section>
+  <div class="wrap">
+    <div class="kicker rv">o que esperar</div>
+    <h2 class="rv">Sua <em>primeira semana</em> no ZeikNem</h2>
+    <p class="lead rv">Sem promessa mágica — só o caminho real de quem começa hoje.</p>
+    <div class="week">
+      <div class="day rv"><div class="n">D1</div><div><h3>Você entra e se instala</h3><p>Questionário de 1 minuto → o app descobre seu ponto fraco e monta seu <b>plano personalizado</b>.</p></div></div>
+      <div class="day rv"><div class="n">D2</div><div><h3>Primeiro treino + primeira redação</h3><p>5 questões com explicação e a <b>primeira nota de redação</b> (sua régua de partida).</p></div></div>
+      <div class="day rv"><div class="n">D4</div><div><h3>O hábito começa a colar</h3><p>Ofensiva de dias ativa 🔥, missões diárias e a trilha de matemática avançando <b>sem dor</b>.</p></div></div>
+      <div class="day rv"><div class="n">D7</div><div><h3>Primeiro simulado</h3><p>10 questões cronometradas, gabarito comentado — e a sensação de que <b>dá, sim, pra virar o jogo</b>.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPARATIVO -->
+<section>
+  <div class="wrap">
+    <div class="kicker rv">faça as contas</div>
+    <h2 class="rv">R$ 2.400/ano de cursinho <em>ou</em> R$ 14,99 uma vez?</h2>
+    <p class="lead rv">Mesmo método, mesma constância — sem mensalidade comendo seu bolso.</p>
+    <div class="cmp rv">
+      <div class="col old">
+        <h3>😩 O caminho tradicional</h3>
+        <div class="pr">R$ 200–400/mês</div>
+        <ul>
+          <li>✖ Mensalidade que nunca acaba</li>
+          <li>✖ Ritmo igual pra turma inteira</li>
+          <li>✖ Redação corrigida tarde (quando corrigem)</li>
+          <li>✖ Trânsito, horário fixo, apostila empilhando</li>
+        </ul>
+      </div>
+      <div class="col new">
+        <span class="tag">A ESCOLHA INTELIGENTE</span>
+        <h3>⚡ ZeikNem</h3>
+        <div class="pr">R$ 14,99 UMA vez</div>
+        <ul>
+          <li>✔ Redação corrigida na hora, até por foto</li>
+          <li>✔ 109 questões + simulado cronometrado</li>
+          <li>✔ Matemática do zero, no seu ritmo</li>
+          <li>✔ Seu celular · 10 min/dia · offline · para sempre</li>
+        </ul>
+      </div>
+    </div>
+    <p class="note">Menos que um lanche por um arsenal completo de aprovação 🍔⚡</p>
+  </div>
+</section>
+
+<!-- OFERTA -->
+<section>
+  <div class="wrap">
+    <div class="offer rv">
+      <div class="rays"></div>
+      <div class="kicker" style="color:#fde68a">condição de lançamento</div>
+      <h2>Tudo isso por menos que <em>um lanche</em></h2>
+      <div class="pbox"><s>R$ 97</s><b>R$ 14,99</b><span>pagamento único · sem mensalidade · acesso para sempre</span></div>
+      <div class="incl">
+        <div>✅ <b>Corretor de redação ENEM</b> (foto ou texto) + treinador de proposta de intervenção</div>
+        <div>✅ <b>109 questões comentadas</b> em 15 matérias + revisão inteligente dos seus erros</div>
+        <div>✅ <b>Simulado cronometrado</b> com gabarito comentado completo</div>
+        <div>✅ <b>Matemática do zero</b>: trilha em 9 lições + ferramentas que resolvem e explicam</div>
+        <div>✅ <b>Leitor de texto com voz</b> + 2 modelos nota 1000</div>
+        <div>✅ <b>Gamificação completa</b>: XP, níveis, conquistas, ofensiva e plano semanal</div>
+      </div>
+      <a class="cta" href="https://pay.sunize.com.br/WsUZzgBI#758533d3-0736-4317-8e46-e0ae1b77d73e" target="_blank" rel="noopener">GARANTIR MEU ACESSO AGORA →</a>
+      <p class="safe">🔒 Pagamento processado com segurança pela Sunize · acesso liberado automaticamente após a confirmação</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section>
+  <div class="wrap faqbox">
+    <div class="kicker rv">antes de garantir</div>
+    <h2 class="rv">Perguntas <em>frequentes</em></h2>
+    <p class="lead rv">As 6 dúvidas que todo mundo tem — respondidas direto.</p>
+    <details class="rv"><summary>Como recebo o produto depois de pagar?</summary><div class="a">Na hora. Confirmado o Pix ou cartão, o <b>link de acesso chega automaticamente</b>. Toque, siga o tutorial de 4 toques e o ZeikNem já fica na tela inicial do seu celular.</div></details>
+    <details class="rv"><summary>Tem mensalidade ou taxa escondida?</summary><div class="a"><b>Não.</b> R$ 14,99 uma única vez e é seu para sempre — sem renovação, sem cobrança extra, sem pegadinha.</div></details>
+    <details class="rv"><summary>Funciona no iPhone? E no computador?</summary><div class="a">Sim: <b>Android, iPhone/iPad e PC</b>. No celular, "Adicionar à tela inicial" instala como app de verdade, com a logo ⚡ e funcionando offline.</div></details>
+    <details class="rv"><summary>Precisa de internet?</summary><div class="a">Só pra abrir e pra ler a <b>foto</b> da redação. O resto funciona <b>100% offline</b> — estude no ônibus, na fila, onde for.</div></details>
+    <details class="rv"><summary>A nota da redação é a oficial?</summary><div class="a">É uma <b>estimativa no padrão do ENEM</b> (5 competências, 0 a 1000) com os critérios reais da prova: norma culta, tema, argumentação, coesão e proposta de intervenção — mais as dicas do que melhorar em cada uma.</div></details>
+    <details class="rv"><summary>Não sei nada de matemática. Serve pra mim?</summary><div class="a">Foi feito pra você: a trilha começa nas <b>4 operações</b> e vai até porcentagem, regra de três e equações — com ferramentas que resolvem junto. Se você "nunca foi bom de matemática", comece pela lição 1 hoje.</div></details>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section>
+  <div class="wrap" style="text-align:center">
+    <h2 class="rv">Daqui a um ano você vai desejar<br>ter <em>começado hoje</em>.</h2>
+    <p class="lead rv">São 10 minutos. O app faz o pesado — você só aparece todo dia.</p>
+    <a class="cta rv" href="https://pay.sunize.com.br/WsUZzgBI#758533d3-0736-4317-8e46-e0ae1b77d73e" target="_blank" rel="noopener">COMEÇAR AGORA — R$ 14,99 →</a>
+    <p class="note">pagamento único · acesso vitalício · liberação imediata</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <b>⚡ ZeikNem · Zeik Estudos</b><br>
+    Produto digital · pagamento processado pela Sunize<br>
+    Este produto não garante aprovação — o resultado depende do seu esforço e constância.<br>
+    © <span id="y"></span> ZeikNem. Todos os direitos reservados.
+  </div>
+</footer>
+
+<!-- barra fixa -->
+<div id="sticky">
+  <div class="in">
+    <div class="pr"><s>R$ 97</s><b>R$ 14,99</b><span>pagamento único · vitalício</span></div>
+    <a class="cta small" href="https://pay.sunize.com.br/WsUZzgBI#758533d3-0736-4317-8e46-e0ae1b77d73e" target="_blank" rel="noopener">GARANTIR ACESSO →</a>
+  </div>
+</div>
+
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+/* countdown real até o ENEM 2026 (8 de novembro) */
+(function(){
+  var alvo=new Date('2026-11-08T08:00:00-03:00').getTime();
+  function tick(){
+    var d=Math.ceil((alvo-Date.now())/86400000);
+    var el=document.getElementById('cd');
+    if(!el)return;
+    el.textContent=d>0?(d+' dia'+(d>1?'s':'')):'é HOJE';
+  }
+  tick();setInterval(tick,60000);
+})();
+/* reveal ao rolar */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.1});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+/* slideshow do celular */
+(function(){
+  var slides=['s1','s2','s3'];var i=0;var dots=document.querySelectorAll('.pdots i');
+  function nx(){
+    document.getElementById(slides[i]).classList.remove('on');dots[i].classList.remove('on');
+    i=(i+1)%slides.length;
+    document.getElementById(slides[i]).classList.add('on');dots[i].classList.add('on');
+  }
+  setInterval(nx,3200);
+})();
+/* barra fixa aparece depois do hero e some perto do footer */
+(function(){
+  var st=document.getElementById('sticky');
+  var show=new IntersectionObserver(function(es){es.forEach(function(e){st.classList.toggle('on',!e.isIntersecting)})},{threshold:0});
+  var hero=document.querySelector('.hero');if(hero)show.observe(hero);
+  var foot=document.querySelector('footer');if(foot)show.observe(foot);
+})();
+</script>
+</body>
+</html>
