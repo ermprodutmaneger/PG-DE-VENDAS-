@@ -636,8 +636,8 @@
       */
       var publicationSettings = Object.assign({
         metaPixelId: '1383161843240880',
-        supportWhatsapp: '',
-        supportEmail: ''
+        supportWhatsapp: '5511990147836',
+        supportEmail: 'zeikdigital@gmail.com'
       }, window.ZEIKNEM_CONFIG || {});
 
       document.getElementById('year').textContent = new Date().getFullYear();
@@ -753,7 +753,7 @@
           if (/^https:\/\/wa\.me\/\d{10,16}(?:[/?#].*)?$/i.test(whatsappUrl)) appendLink(whatsappUrl, '◉', 'WhatsApp oficial');
         }
         var email = String(publicationSettings.supportEmail || '').trim();
-        if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) appendLink('mailto:' + encodeURIComponent(email), '✉', email);
+        if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) appendLink('mailto:' + email, '✉', email);
         if (hasContact) supportCard.hidden = false;
       }());
 

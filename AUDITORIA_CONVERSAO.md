@@ -27,7 +27,7 @@ Os problemas que mais podiam derrubar a conversão eram:
   - `view_item` quando a landing é aberta;
   - `begin_checkout` quando qualquer CTA é clicado, com a posição do botão em `cta_location`.
 - Como a política escolhida foi de 7 dias, incluí a **garantia de 7 dias** na oferta e no FAQ, sem prometer aprovação.
-- Deixei uma configuração segura para Meta Pixel, WhatsApp e e-mail no final do HTML. O Pixel Meta informado foi adicionado e só carrega depois de consentimento explícito; os contatos só aparecem quando dados reais forem preenchidos.
+- Deixei uma configuração segura para Meta Pixel, WhatsApp e e-mail no final do HTML. O Pixel Meta informado foi adicionado e só carrega depois de consentimento explícito; os contatos oficiais informados aparecem no rodapé.
 
 A nova página **não inventa** testemunhos, número de alunos, desconto ou contato de suporte. Isso é proposital: só inclua essas informações quando puder comprová-las.
 
