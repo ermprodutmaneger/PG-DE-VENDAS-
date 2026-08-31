@@ -27,20 +27,22 @@ Os problemas que mais podiam derrubar a conversão eram:
   - `view_item` quando a landing é aberta;
   - `begin_checkout` quando qualquer CTA é clicado, com a posição do botão em `cta_location`.
 - Como a política escolhida foi de 7 dias, incluí a **garantia de 7 dias** na oferta e no FAQ, sem prometer aprovação.
-- Deixei uma configuração segura para Meta Pixel, WhatsApp e e-mail no final do HTML. O Pixel só carrega depois de consentimento explícito; os contatos só aparecem quando dados reais forem preenchidos.
+- Deixei uma configuração segura para Meta Pixel, WhatsApp e e-mail no final do HTML. O Pixel Meta informado foi adicionado e só carrega depois de consentimento explícito; os contatos só aparecem quando dados reais forem preenchidos.
 
-A nova página **não inventa** testemunhos, número de alunos, desconto, Pixel ID ou contato de suporte. Isso é proposital: só inclua essas informações quando puder comprová-las.
+A nova página **não inventa** testemunhos, número de alunos, desconto ou contato de suporte. Isso é proposital: só inclua essas informações quando puder comprová-las.
 
 ## A parte que ainda precisa ser configurada: rastreamento real
 
-O HTML agora prepara eventos, mas ele **não possui ID de pixel/tag**. Isso evita colocar um ID desconhecido e evita duplicar eventos. Para a campanha medir de verdade, configure um destes caminhos com consentimento adequado à LGPD:
+O Pixel Meta informado foi colocado na landing e só carrega depois que a pessoa aceita a medição no aviso de cookies. Depois do consentimento, a página envia `PageView` e `ViewContent`; quando a pessoa clica em um CTA, envia `InitiateCheckout` com valor `14.99` e moeda `BRL`.
 
-1. **Meta Ads / Google Ads / TikTok:** instale a tag base via Google Tag Manager (ou diretamente, se souber exatamente o que está fazendo).
-2. No GTM, faça o mapeamento dos eventos já emitidos pela página:
+Ainda falta a etapa decisiva:
+
+1. **Venda aprovada não pode ser disparada pela landing.** Configure o evento `Purchase` na confirmação de pagamento da Sunize, em webhook, integração oficial ou página de obrigado que só abra depois de um pagamento aprovado. Ele deve disparar uma única vez, com valor `14.99` e moeda `BRL`.
+2. Evite duplicidade: se o checkout da Sunize já envia eventos Meta/CAPI, não instale uma segunda marcação de `Purchase` por GTM ou script manual.
+3. Teste uma compra real ou de teste antes de escalar: abra uma URL com UTM, aceite a medição, clique em um CTA, confira se a UTM chegou ao checkout, veja os eventos em **Test Events** no Gerenciador de Eventos da Meta e confirme que a compra aprovada gera apenas um `Purchase`.
+4. Caso depois use Google Ads ou TikTok, faça o mapeamento dos eventos do `dataLayer` em um GTM com consentimento adequado à LGPD:
    - `view_item` → visualização da página/produto;
    - `begin_checkout` → início do checkout.
-3. **Venda aprovada não pode ser disparada pela landing.** Configure o evento `Purchase` na confirmação de pagamento da Sunize, em webhook, integração oficial ou página de obrigado que só abra depois de um pagamento aprovado. Ele deve disparar uma única vez, com valor `14.99` e moeda `BRL`.
-4. Teste uma compra real ou de teste antes de escalar: abra uma URL com UTM, clique em um CTA, confira se a UTM chegou ao checkout, veja os eventos no modo Preview do GTM/“Test events” e confirme que a compra aprovada gera apenas um `Purchase`.
 
 Exemplo para testar o repasse de atribuição:
 
